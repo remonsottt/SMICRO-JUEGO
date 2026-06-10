@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg-primary: #0F1117;
+  --color-bg-surface: #1A1D2E;
+  --color-bg-surface-2: #252840;
+  --color-accent-green: #00FF88;
+  --color-accent-amber: #FFB800;
+  --color-accent-blue: #60A5FA;
+  --color-correct: #22C55E;
+  --color-wrong: #EF4444;
+  --color-neutral: #94A3B8;
+  --color-text-primary: #E2E8F0;
+  --color-text-muted: #64748B;
+  --font-mono: 'JetBrains Mono', monospace;
+  --font-sans: 'Inter', sans-serif;
+}
+
+body {
+  margin: 0;
+  background-color: #0F1117;
+  color: #E2E8F0;
+  font-family: 'Inter', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+pre {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+@keyframes blink {
+  0%, 50% { opacity: 1; }
+  51%, 100% { opacity: 0; }
+}
+
+@keyframes pulse-green {
+  0%, 100% { opacity: 0.3; }
+  50% { opacity: 1; }
+}
+
+@keyframes circuit-draw {
+  from { stroke-dashoffset: 1000; }
+  to { stroke-dashoffset: 0; }
+}
+
+.animate-blink {
+  animation: blink 1s step-end infinite;
+}
+
+.animate-pulse-green {
+  animation: pulse-green 2s ease-in-out infinite;
+}
+
+.circuit-line {
+  stroke-dasharray: 1000;
+  animation: circuit-draw 3s ease-out forwards;
+}
